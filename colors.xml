@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bluechat_primary">#1A6DFF</color>
+    <color name="bluechat_primary_dark">#0D47A1</color>
+    <color name="bluechat_surface">#F7F9FC</color>
+    <color name="white">#FFFFFF</color>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Chat bubble -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,30h40c6.63,0 12,5.37 12,12v20c0,6.63 -5.37,12 -12,12H48l-14,11V74h0c-6.63,0 -12,-5.37 -12,-12V42c0,-6.63 5.37,-12 12,-12z" />
+    <!-- Bluetooth glyph inside bubble -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M47,45 L62,59 L54,66 L54,38 L62,45 L47,59"
+        android:strokeColor="#1A6DFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.6" />
+</vector>
